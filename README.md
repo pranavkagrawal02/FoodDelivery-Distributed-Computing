@@ -1,4 +1,4 @@
-# Distributed Food Delivery System - Group 33
+# Distributed Food Delivery System 
 ### Vector Clocks and Chandy-Lamport Global Snapshot
 
 ## Project overview
